@@ -97,13 +97,6 @@ Lo que más trabajé en el último año fue el diseño de arquitectura: comparar
 - Leo y escribo poesía.
 - Me gusta aprender habilidades nuevas.
 
-## Estadísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Angie-Natalia-Cobo-Vasquez&show_icons=true&hide_border=true&bg_color=0F1B33&title_color=D9A441&text_color=F5F7FA&icon_color=D9A441" alt="Estadísticas de GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Angie-Natalia-Cobo-Vasquez&layout=compact&hide_border=true&bg_color=0F1B33&title_color=D9A441&text_color=F5F7FA" alt="Lenguajes más usados">
-</p>
-
 <div align="center">
 
 *Aprender, explicar y construir.*
